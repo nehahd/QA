@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+.cache/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+
+# Docker junk
+Dockerfile~
